@@ -1,0 +1,18 @@
+order_attributes:
+  prescriber_firstname:
+    label: Prescriber First Name
+    is_visible_on_front: 0
+  prescriber_lastname:
+    label: Prescriber Last Name
+    is_visible_on_front: 0
+  prescriber_email:
+    label: Prescriber Email
+    is_visible_on_front: 0
+  prescriber_phone:
+    label: Prescriber phone
+    is_visible_on_front: 0
+  transaction_id:
+    label: Transaction Id
+    is_visible_on_front: 0
+
+            

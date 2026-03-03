@@ -1,0 +1,7 @@
+categories:
+  enabled: 1
+  method: code
+  sources:
+        - app/code/Indaus/Setup/Setup/configurator/v0.0.5/categories/b2b_source_categories.yaml
+        - app/code/Indaus/Setup/Setup/configurator/v0.0.5/categories/mma_source_categories.yaml
+      

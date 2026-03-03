@@ -1,0 +1,5 @@
+blocks:
+  enabled: 1
+  method: code
+  sources:
+    - app/code/Indaus/Setup/Setup/configurator/v1.0.0/blocks/blocks.yaml

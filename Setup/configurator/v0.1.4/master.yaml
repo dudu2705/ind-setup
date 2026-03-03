@@ -1,0 +1,6 @@
+order_attributes:
+  enabled: 1
+  method: code
+  sources:
+        - app/code/Indaus/Setup/Setup/configurator/v0.1.4/order_attributes/attributes.yaml
+

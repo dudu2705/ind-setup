@@ -1,0 +1,27 @@
+order_attributes:
+  code:
+    label: Code
+  authorised_to_leave:
+      label: Authorised To Leave
+      checkout_step: 4
+      frontend_input: radios
+      option:
+          order:
+            option_0: 1
+            option_1: 2
+          value:
+            option_0:
+              0: Signature Required
+            option_1:
+              0: Authority to Leave
+  discreet_packaging:
+        label: Discreet Packaging
+        checkout_step: 4
+        frontend_input: checkboxes
+        option:
+          order:
+            option_0: 1
+          value:
+            option_0:
+              0: Use discreet packaging for my order
+            

@@ -1,0 +1,7 @@
+order_attributes:
+  purchase_order_number:
+    label: Purchase Order Number
+    checkout_step: 3
+    sorting_order: 10
+    max_text_length: 20
+    save_to_future_checkout: 0

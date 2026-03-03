@@ -1,0 +1,26 @@
+order_attributes:
+  authorised_to_leave:
+    label: Authorised To Leave
+    save_to_future_checkout: 0
+    checkout_step: 4
+    sorting_order: 10
+    shipping_methods:
+      0: amstrates_amstrates1
+      1: amstrates_amstrates2
+      2: amstrates_amstrates3
+      3: amstrates_amstrates4
+      4: amstrates_amstrates5
+      5: flatrate_flatrate
+      6: tablerate_bestway
+  shipping_comment:
+    label: Shipping Comment
+    save_to_future_checkout: 0
+    frontend_input: textarea
+    sorting_order: 15
+    max_text_length: 60
+    checkout_step: 4
+  discreet_packaging:
+    label: Discreet Packaging
+    save_to_future_checkout: 0
+    checkout_step: 4
+    sorting_order: 20     

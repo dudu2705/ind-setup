@@ -1,0 +1,4 @@
+order_attributes:
+  shipping_comment:
+    label: Shipping Comment
+    frontend_input: textarea

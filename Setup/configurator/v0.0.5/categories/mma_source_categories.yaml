@@ -1,0 +1,116 @@
+categories:
+- store_group: B2C
+  categories:
+  - name: Bathroom and toilet aids
+    categories:
+    - name: Shower and Bathroom aids
+      categories:
+      - name: Bath lifters
+      - name: Shower Chairs
+      - name: Stools (bath/shower)
+      - name: Transfer benches
+    - name: Toilet aids
+      categories:
+      - name: Commode chairs
+      - name: Over Toilet aids
+      - name: Toileting accessories
+      - name: Toilet seat raiser
+    - name: Transporter Commodes
+  - name: Bathroom/Washing
+  - name: Daily living aids
+    categories:
+    - name: Auto/Car
+    - name: Bedroom
+    - name: Dressing
+    - name: Exercise
+    - name: Kitchen
+    - name: Living room
+      categories:
+      - name: Other
+      - name: Other tables
+      - name: Overbed tables
+  - name: Electric beds (accessories, pressure care)
+    categories:
+    - name: Active mattreses
+    - name: Bed accessories
+      categories:
+      - name: Bed headboards
+      - name: Bed rails
+      - name: Bed tables
+      - name: Mattress coverings
+    - name: Electric beds
+    - name: Pressure care mattresses
+    - name: Standard mattresses
+  - name: Electric scooters
+    categories:
+    - name: Bariatric
+      categories:
+      - name: All weather
+      - name: Wide seat
+        categories:
+        - name: Golf
+    - name: Medium
+      categories:
+      - name: Med-large
+    - name: Other
+    - name: Scooter accessories
+    - name: Small/Portable
+      categories:
+      - name: Portable
+  - name: Large/Heavy Duty
+  - name: Patient lifters and ramps
+    categories:
+    - name: Patient Lifters
+      categories:
+      - name: Bed poles
+      - name: Heavy duty
+      - name: Single fold aluminium
+      - name: Slings
+      - name: Standard
+      - name: Standup lifter
+    - name: Ramps
+      categories:
+      - name: Multipurpose
+      - name: Threshold ramps
+    - name: Stair Lifts
+  - name: Seating
+    categories:
+    - name: Cushions - Pressure Care
+    - name: Day chairs
+      categories:
+      - name: Accessories (foot stools, tables)
+      - name: High back
+      - name: Low back
+      - name: Medium back
+    - name: Lift and recline chairs
+      categories:
+      - name: Bariatric
+      - name: Custom modified
+      - name: Dual motor
+      - name: Single motor
+    - name: Nursing chairs
+      categories:
+      - name: Deluxe bed
+      - name: Princess bed
+  - name: Walking aids
+    categories:
+    - name: Walkers
+      categories:
+      - name: Crutches
+      - name: Walker accessories
+      - name: Walking frames
+  - name: Wheelchairs (electric/manual)
+    categories:
+    - name: Manual
+      categories:
+      - name: Self-propelled
+        categories:
+        - name: Transit
+      - name: Tilt and recline manual
+    - name: Power assisted
+    - name: Powered
+      categories:
+      - name: Attendant Controlled
+      - name: Light rehab power wheelchairs
+        categories:
+        - name: Portable Power

@@ -1,0 +1,352 @@
+categories:
+- store_group: B2B
+  categories:
+  - name: Continence Aids
+    categories:
+    - name: Bedding Chair & Floor Protection
+      categories:
+      - name: Bed Pads & Mattress Protection
+      - name: Blanket, Doona & Quilts Protection
+      - name: Chair Protection
+      - name: Floor Mats
+      - name: Pillow Protection
+    - name: Bedding, Chair & Floor Protection (Washable)
+      categories:
+      - name: Bed Pads & Mattress Protection
+      - name: Blanket, Doona & Quilts Protection
+      - name: Chair Protection
+      - name: Pillow Protection
+    - name: Bowel Care
+      categories:
+      - name: Anal Plugs
+      - name: Bowel Irrigation
+      - name: Enemas & Laxatives
+      - name: Ostomy Cecostomy & Urostomy products
+    - name: Children's Nappies & Accessories
+      categories:
+      - name: Children
+      - name: Nappies
+      - name: Nappy Bags
+      - name: Nappy Liners
+      - name: Pull Ups
+      - name: Training & Protective Pants
+      - name: Wipes
+    - name: Childrens Nappies & Accessories
+    - name: Disposable Pads, Pants & Liners
+      categories:
+      - name: All In One
+      - name: Booster Pads
+      - name: Disposable Protective Pants
+      - name: Guards & Shields
+      - name: Pad & Pant System
+    - name: Pads, Pants & Liners
+      categories:
+      - name: All In One
+      - name: Booster Pads
+      - name: Disposable Protective Pants
+      - name: Guards & Shields
+      - name: Pad & Pant System
+      - name: Pad Storage
+      - name: Washable Protective Pads
+    - name: Swimwear
+      categories:
+      - name: Female
+      - name: Male
+      - name: Unisex
+    - name: Washable Products
+      categories:
+      - name: Booster Pads
+      - name: Protective Pants
+      - name: Swimwear
+  - name: Daily Living & Mobility Aids
+    categories:
+    - name: Clothing & Dressing Aids
+    - name: Eating, Drinking & Meal Preparation
+      categories:
+      - name: Bibs & Aprons
+      - name: Cups & Drinking Aids
+      - name: Cutlery
+      - name: Kitchen Aids
+      - name: Miscellaneous
+    - name: Household Aids
+      categories:
+      - name: Bathroom Aids
+      - name: Bedroom Aids
+      - name: Hobby Aids
+      - name: Medication Management
+      - name: Miscellaneous
+      - name: Reaching & Gripping Aids
+      - name: Waterproof Covers
+    - name: Household Products
+      categories:
+      - name: Battery
+      - name: Manchester
+      - name: Miscellaneous
+      - name: Plastic Bags & Bin Liners
+      - name: Tissues & Dispensers
+      - name: Toilet Paper
+      - name: Towels
+    - name: Pressure Sore Prevention & Care
+      categories:
+      - name: Air Floatation
+      - name: Covers
+      - name: Foam Cushions
+      - name: Gel Cushions
+      - name: Mattresses
+      - name: Sheepskin
+    - name: Rehabilitation & Training
+    - name: Support Brace
+      categories:
+      - name: Support Gloves
+    - name: Walking & Mobility Aids
+      categories:
+      - name: Driving Aids
+      - name: Lift & Transfer
+      - name: Walking Aids
+      - name: Wheelchair Accessories
+  - name: Medical Aids
+    categories:
+    - name: Entral Feeding
+      categories:
+      - name: Accessories
+      - name: Feeding Bag
+      - name: Feeding Set
+      - name: Feeding Tube
+    - name: First Aid
+      categories:
+      - name: CPR & Resuscitation
+      - name: Emergency Blanket
+      - name: First Aid Kit & Accessories
+      - name: Hot & Cold Therapy
+    - name: General
+      categories:
+      - name: Audiometry
+      - name: Blood Pressure Monitors & Cuffs
+      - name: Blood Testing & Urinalysis
+      - name: Eye Protection
+      - name: Forceps
+      - name: Gloves
+      - name: Masks
+      - name: Medical Containers
+      - name: Medical Waste Management
+      - name: Medication Management
+      - name: Miscellaneous
+      - name: Scissors
+      - name: Stethoscopes
+      - name: Thermometers
+    - name: Needles, Syringes & Solution
+      categories:
+      - name: Infusion Sets
+      - name: IV Accessories
+      - name: Lancets
+      - name: Miscellaneous
+      - name: Needles
+      - name: Sharp Safe Containers
+      - name: Solutions
+      - name: Syringes
+    - name: Needles, Syringes & Solutions
+      categories:
+      - name: IV Accessories
+      - name: Needles
+      - name: Solutions
+      - name: Syringes
+    - name: Respiratory Aids
+      categories:
+      - name: Airway Equipment
+      - name: Suction & Vacuum
+    - name: Respiratory (Breathing) Aids
+      categories:
+      - name: Airway Equipment
+      - name: Miscellaneous
+      - name: Nebulisers & Accessories
+      - name: Suction & Vacuum
+      - name: Vaporisers
+    - name: Tracheostomy Aids
+      categories:
+      - name: Miscellaneous
+      - name: Speaking Valves & Vents
+      - name: Suction Catheters
+      - name: Tracheostomy Tubes
+  - name: Nutrition
+    categories:
+    - name: Entral Feeding
+      categories:
+      - name: Accessories
+      - name: Feeding Bag
+      - name: Feeding Set
+      - name: Feeding Tube
+    - name: Infant & Child Supplements
+    - name: Supplements
+    - name: Vitamins
+      categories:
+      - name: Cold, Flu & Allergy
+      - name: General Well-being
+      - name: Inhalants
+      - name: Miscellaneous
+      - name: Multivitamins
+      - name: Muscular Pain
+      - name: Women's Health
+  - name: Other
+    categories:
+    - name: Clothing & Eye Protection
+      categories:
+      - name: Apron & Bibs
+      - name: Caps
+      - name: Eye Protection
+      - name: Overshoes
+    - name: Disinfectants & Cleaners
+      categories:
+      - name: Disinfectants
+      - name: Miscellaneous
+      - name: Odour Control
+      - name: Plastic Bags & Bin Liners
+      - name: Sterilisers
+      - name: Wipes
+    - name: Gloves
+      categories:
+      - name: Cleaning Gloves
+      - name: Gloves
+    - name: Personal Grooming & Hygiene
+      categories:
+      - name: Aural Hygiene
+      - name: Female Hygiene & Pregnancy
+      - name: Masks
+      - name: Miscellaneous
+      - name: Products
+      - name: Razors & Shaving Cream
+      - name: Sanitisers
+      - name: Shampoo & Comb
+      - name: Soap & Body Wash
+      - name: Swabs
+      - name: Wipes & Wash Cloths
+  - name: Skin Care
+    categories:
+    - name: Adhesive & Adhesive Removers
+    - name: Burn Treatments
+    - name: Creams, Lotions, Gels & Oils
+      categories:
+      - name: Barrier & Protection
+      - name: Cleaning & Bathing
+      - name: Eczema & Skin Irritation
+      - name: Foot Care
+      - name: Healing
+      - name: Infant & Children
+      - name: Miscellaneous
+      - name: Moisturisers
+      - name: Sun Protection & Care
+    - name: Scar Management
+    - name: Skin Closure Products
+      categories:
+      - name: Alcohol Wipes
+      - name: Cloth
+      - name: Glue
+      - name: Miscellaneous
+      - name: Strips
+    - name: Wipes & Wash Cloths
+      categories:
+      - name: Wet Wipes
+  - name: Urology
+    categories:
+    - name: Catheter & Drainage Accessories
+      categories:
+      - name: Connectors
+      - name: Drain Bag Hangers & Drain Fix
+      - name: Leg Bag Holders
+      - name: Lubricants
+      - name: Miscellaneous
+      - name: Solutions
+      - name: Stabilisation Devices
+      - name: Straps
+      - name: Tubing & Tube Clamps
+      - name: Valves
+    - name: Catheters
+      categories:
+      - name: Catheter Packs
+      - name: Dilator & Dilation Catheters
+      - name: For Children
+      - name: Indwelling Catheters
+      - name: Indwelling Catheters (Long Term)
+      - name: Nelaton/Intermittent Catheters
+      - name: Nelaton/Intermittent Catheters (Short Term)
+    - name: Condom Drainage / External Catheters
+      categories:
+      - name: External Catheter Accessories
+      - name: Included - Non Latex
+      - name: No-Tape-Latex
+      - name: Self Adhesive
+      - name: Separate Adhesive Strip
+    - name: Drain and Leg Bags
+      categories:
+      - name: Accessories
+      - name: Drain Bags
+      - name: Leg Bags
+    - name: Urinals & Bed Pans
+      categories:
+      - name: Bed Pans
+      - name: Specimen Collectors
+      - name: Urinals
+    - name: Urostomy, Ostomy & Cecostomy Products
+  - name: Wound Care
+    categories:
+    - name: Bandages
+      categories:
+      - name: Adhesive
+      - name: Band Aid
+      - name: Cast Bandages
+      - name: Cohesive Bandages
+      - name: Compression Bandages
+      - name: Conforming Bandages
+      - name: Crepe Bandages
+      - name: Miscellaneous
+      - name: Padding Bandages
+      - name: Retention Bandages
+      - name: Triangular
+      - name: Tubular
+    - name: Burn Treatments
+    - name: Compression Stockings & Socks
+      categories:
+      - name: Body Stockings
+      - name: Knee High Socks
+      - name: Knee High Stockings
+      - name: Stocking Adhesives
+      - name: Stocking Applicators
+      - name: Thigh High Socks
+      - name: Thigh High Stockings
+      - name: Travel Stockings & Socks
+      - name: Ulcer Treatment Stockings & Socks
+      - name: Waist High Stockings
+    - name: Scar Management
+    - name: Skin Closure Products
+      categories:
+      - name: Glue
+      - name: Miscellaneous
+      - name: Strips
+    - name: Slings & Collars
+    - name: Tapes
+      categories:
+      - name: Adhesive
+      - name: Fixation
+      - name: Retention
+      - name: Surgical
+    - name: Wipes & Wash Cloths
+    - name: Wound Care Sprays
+    - name: Wound Dressings
+      categories:
+      - name: Alginates
+      - name: Antimicrobial
+      - name: Cavity Fillers
+      - name: Collagen
+      - name: Debriding Products
+      - name: Exudate Management
+      - name: Gauzes
+      - name: Hydrotherapy Dressings
+      - name: Island Dressings
+      - name: Mesh & Tulle Dressings
+      - name: Miscellaneous
+      - name: Negative Pressure Wound
+      - name: Therapy (NPWT) System
+      - name: Transparent Dressings
+    - name: Wound Irrigation
+      categories:
+      - name: Drainage
+      - name: Solutions

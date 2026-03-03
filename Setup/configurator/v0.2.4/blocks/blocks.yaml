@@ -1,0 +1,6 @@
+customer_type_locked_message:
+  block:
+    -
+      source: app/code/Indaus/Setup/Setup/configurator/v0.2.4/blocks/customer_type_locked_message.html
+      title: Customer type locked message
+      is_active: 1

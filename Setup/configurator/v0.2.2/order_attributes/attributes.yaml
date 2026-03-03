@@ -1,0 +1,104 @@
+order_attributes:
+  purchase_order_number:
+    label: Purchase Order Number
+    checkout_step: 3
+    sorting_order: 10
+    max_text_length: 20
+  code:
+      label: Code
+      is_visible_on_front: 0
+      save_to_future_checkout: 0
+      checkout_step: 4
+      sorting_order: 10
+  authorised_to_leave:
+      label: Authorised To Leave
+      save_to_future_checkout: 0
+      checkout_step: 3
+      sorting_order: 10
+  shipping_comment:
+      label: Shipping Comment
+      save_to_future_checkout: 0
+      frontend_input: textarea
+      sorting_order: 15
+      max_text_length: 60
+      checkout_step: 3
+  discreet_packaging:
+      label: Discreet Packaging
+      save_to_future_checkout: 0
+      checkout_step: 3
+      sorting_order: 20
+  prescriber_firstname:
+      label: Prescriber First Name
+      save_to_future_checkout: 0
+  prescriber_lastname:
+      label: Prescriber Last Name
+      save_to_future_checkout: 0
+  prescriber_email:
+      label: Prescriber Email
+      save_to_future_checkout: 0
+  prescriber_phone:
+      label: Prescriber phone
+      save_to_future_checkout: 0
+  transaction_id:
+      label: Transaction Id
+      save_to_future_checkout: 0
+  company_custattr_label_1:
+      label: Company Custom Attribute Label 1
+      save_to_future_checkout: 0
+  company_custattr_label_2:
+      label: Company Custom Attribute Label 2
+      save_to_future_checkout: 0
+  company_custattr_label_3:
+      label: Company Custom Attribute Label 3
+      save_to_future_checkout: 0
+  company_custattr_label_4:
+      label: Company Custom Attribute Label 4
+      save_to_future_checkout: 0
+  company_custattr_label_5:
+      label: Company Custom Attribute Label 5
+      save_to_future_checkout: 0
+  company_custattr_value_1:
+      label: Company Custom Attribute Value 1
+      save_to_future_checkout: 0
+  company_custattr_value_2:
+      label: Company Custom Attribute Value 2
+      save_to_future_checkout: 0
+  company_custattr_value_3:
+      label: Company Custom Attribute Value 3
+      save_to_future_checkout: 0
+  company_custattr_value_4:
+      label: Company Custom Attribute Value 4
+      save_to_future_checkout: 0
+  company_custattr_value_5:
+      label: Company Custom Attribute Value 5
+      save_to_future_checkout: 0
+  company_ordattr_label_1:
+      label: Company Custom Attribute Label 1
+      save_to_future_checkout: 0
+  company_ordattr_label_2:
+      label: Company Order Attribute Label 2
+      save_to_future_checkout: 0
+  company_ordattr_label_3:
+      label: Company Order Attribute Label 3
+      save_to_future_checkout: 0
+  company_ordattr_label_4:
+      label: Company Order Attribute Label 4
+      save_to_future_checkout: 0
+  company_ordattr_label_5:
+      label: Company Order Attribute Label 5
+      save_to_future_checkout: 0
+  company_ordattr_value_1:
+      label: Company Order Attribute Value 1
+      save_to_future_checkout: 0
+  company_ordattr_value_2:
+      label: Company Order Attribute Value 2
+      save_to_future_checkout: 0
+  company_ordattr_value_3:
+      label: Company Order Attribute Value 3
+      save_to_future_checkout: 0
+  company_ordattr_value_4:
+      label: Company Order Attribute Value 4
+      save_to_future_checkout: 0
+  company_ordattr_value_5:
+      label: Company Order Attribute Value 5
+      save_to_future_checkout: 0
